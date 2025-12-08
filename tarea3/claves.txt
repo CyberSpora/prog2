@@ -1,0 +1,12 @@
+5e6335ec20b5bb09e09978c26666caffffa48181  src/fecha.cpp
+6a2f4f900ad9458bac0d4105e2e60f48946536a2  src/libro.cpp
+fa94e8d4d925b571c61260db87b389c497711161  src/socio.cpp
+7fd15212cf1533e00ef9a77e3649128609d93c31  src/prestamo.cpp
+c443648b1bc460f1884e8e887162ccee794b0a25  src/lseSocios.cpp
+3b9c2b68242e08689529043e7603d8efa2f1ae31  src/ldePrestamos.cpp
+62c3251b3aa044515818711f799e24d10e7af176  src/abbLibros.cpp
+96d3f2196ecf6c0b1def86ecf41c3256f04811a1  src/reserva.cpp
+479543bcac9072491d022474ef65ea6459d1bedf  src/colaReservas.cpp
+83d9e24a594e27aefd06aca2f250bab332d5f573  src/agGeneros.cpp
+b368061b6439d9478a3c79b2dc7791338cb9ad80  src/conjuntoGeneros.cpp
+100e739d10c16703fe92a4b54f6d3c28f967c4c4  src/biblioteca.cpp
