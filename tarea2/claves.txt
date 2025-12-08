@@ -1,0 +1,7 @@
+5e6335ec20b5bb09e09978c26666caffffa48181  src/fecha.cpp
+6a2f4f900ad9458bac0d4105e2e60f48946536a2  src/libro.cpp
+fa94e8d4d925b571c61260db87b389c497711161  src/socio.cpp
+73c709c38b1cb0c4ce43b23c4e8e123df2c4f5ce  src/prestamo.cpp
+c443648b1bc460f1884e8e887162ccee794b0a25  src/lseSocios.cpp
+749a890ebe436fb73f3649b2f2a1f668f3b4f7bb  src/ldePrestamos.cpp
+62c3251b3aa044515818711f799e24d10e7af176  src/abbLibros.cpp
